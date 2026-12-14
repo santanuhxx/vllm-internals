@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Third-party source code
+vllm-source/
+
+# Models and weights
+models/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Local logs
+*.log
+
+# IDE
+.vscode/
+.idea/
